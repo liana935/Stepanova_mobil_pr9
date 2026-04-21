@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="title_size">48sp</dimen>
+    <dimen name="subtitle_size">28sp</dimen>
+    <dimen name="text_size">22sp</dimen>
+    <dimen name="button_width">300dp</dimen>
+    <dimen name="input_width">400dp</dimen>
+    <dimen name="album_card_size">180dp</dimen>
+</resources>

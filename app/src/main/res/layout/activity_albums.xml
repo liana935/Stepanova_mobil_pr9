@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="32dp">
+
+    <!-- Верхняя панель: Заголовок + Логотип -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="32dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Альбомы"
+            android:textSize="48sp"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="150dp"
+            android:layout_height="60dp"
+            android:src="@drawable/logo"
+            android:scaleType="fitCenter" />
+
+    </LinearLayout>
+
+    <!-- Сетка альбомов (просто 4 фото в ряд) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/album1"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_margin="12dp"
+            android:src="@drawable/pesni1"
+            android:scaleType="centerCrop"
+            android:focusable="true"
+            android:clickable="true" />
+
+        <ImageView
+            android:id="@+id/album2"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_margin="12dp"
+            android:src="@drawable/pesni2"
+            android:scaleType="centerCrop"
+            android:focusable="true"
+            android:clickable="true" />
+
+        <ImageView
+            android:id="@+id/album3"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_margin="12dp"
+            android:src="@drawable/pesni3"
+            android:scaleType="centerCrop"
+            android:focusable="true"
+            android:clickable="true" />
+
+        <ImageView
+            android:id="@+id/album4"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_margin="12dp"
+            android:src="@drawable/pesni4"
+            android:scaleType="centerCrop"
+            android:focusable="true"
+            android:clickable="true" />
+
+    </LinearLayout>
+
+</LinearLayout>
